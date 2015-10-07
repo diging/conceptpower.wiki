@@ -4,7 +4,7 @@
 
 Unfortunately the DB4O maven repository is no longer working. To manually install the necessary jar file, do the following:
 
-- In the cloned repository, there is a folder `src/main/resources/lib/db4o-8.0`.
+- In the cloned repository, there is a folder `lib`.
 - In a terminal, navigate to this folder.
 - Then run the following command:
 
